@@ -1,0 +1,58 @@
+{
+  "quotes": [
+    {
+      "id": "1",
+      "text": "Code is like humor. When you have to explain it, it's bad.",
+      "author": "Cory House",
+      "category": "funny"
+    },
+    {
+      "id": "2",
+      "text": "First, solve the problem. Then, write the code.",
+      "author": "John Johnson",
+      "category": "sweet"
+    },
+    {
+      "id": "3",
+      "text": "Experience is the name everyone gives to their mistakes.",
+      "author": "Oscar Wilde",
+      "category": "dark"
+    },
+    {
+      "id": "4",
+      "text": "In order to be irreplaceable, one must always be different.",
+      "author": "Coco Chanel",
+      "category": "sweet"
+    },
+    {
+      "id": "5",
+      "text": "Java is to JavaScript what car is to Carpet.",
+      "author": "Chris Heilmann",
+      "category": "funny"
+    },
+    {
+      "id": "b47b",
+      "text": "Code is like humor. When you have to explain it, it's bad.",
+      "author": "Cory House",
+      "category": "funny"
+    },
+    {
+      "id": "bbf6",
+      "text": "hi erichh",
+      "author": "samm",
+      "category": "dark"
+    },
+    {
+      "id": "a0ac",
+      "text": "Lyceum of Alabang is the Best",
+      "author": "Erich Garcia",
+      "category": "sarcastic"
+    },
+    {
+      "id": "8b34",
+      "text": "Erichh",
+      "author": "Garcia",
+      "category": "sarcastic"
+    }
+  ]
+}

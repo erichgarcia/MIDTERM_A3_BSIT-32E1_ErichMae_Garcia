@@ -1,0 +1,219 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* APP CONTAINER */
+.app-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+    header h1 {
+        text-align: center;
+        color: #667eea;
+        margin-bottom: 20px;
+    }
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+    .navbar a {
+        text-decoration: none;
+        color: #666;
+        padding: 10px 20px;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+
+        .navbar a:hover {
+            background: #f0f0f0;
+        }
+
+        .navbar a.active {
+            background: #667eea;
+            color: white;
+        }
+
+/* FILTER BAR */
+.filter-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+    .filter-bar button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 20px;
+        background: white;
+        color: #667eea;
+        cursor: pointer;
+        transition: 0.3s;
+        font-size: 14px;
+    }
+
+        .filter-bar button.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .filter-bar button:hover {
+            transform: translateY(-2px);
+        }
+
+/* QUOTE DISPLAY */
+.quote-display-container {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.quote-text {
+    font-size: 24px;
+    font-style: italic;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.quote-author {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* CATEGORY TAG */
+.category-tag {
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+    .category-tag.sweet {
+        background: #ff6b9d;
+    }
+
+    .category-tag.funny {
+        background: #ffa500;
+    }
+
+    .category-tag.dark {
+        background: #444;
+    }
+
+    .category-tag.sarcastic {
+        background: #9b59b6;
+    }
+
+/* BUTTON */
+.new-quote-btn {
+    padding: 12px 35px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    .new-quote-btn:hover {
+        background: #764ba2;
+    }
+
+/* ADD QUOTE FORM */
+.add-quote-form {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+    /* FORM INPUTS */
+    .add-quote-form textarea,
+    .add-quote-form input,
+    .add-quote-form select {
+        width: 100%;
+        padding: 12px;
+        border-radius: 8px;
+        border: 2px solid #e0e0e0;
+        font-size: 16px;
+        font-family: inherit;
+    }
+
+    .add-quote-form textarea {
+        min-height: 120px;
+        resize: vertical;
+    }
+
+        .add-quote-form textarea:focus,
+        .add-quote-form input:focus,
+        .add-quote-form select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+    /* SUBMIT BUTTON */
+    .add-quote-form button {
+        margin-top: 10px;
+        padding: 12px;
+        background: #667eea;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+        .add-quote-form button:hover {
+            background: #764ba2;
+        }
+
+        .add-quote-form button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+/* EMPTY STATE */
+.no-quotes {
+    text-align: center;
+    color: #666;
+    font-size: 18px;
+}
